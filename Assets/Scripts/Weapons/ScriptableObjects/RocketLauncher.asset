@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2acde1aba4bf1424dbe16a00b96388d2, type: 3}
+  m_Name: RocketLauncher
+  m_EditorClassIdentifier: Assembly-CSharp::WeaponData
+  weaponName: RocketLauncher
+  damage: 10
+  range: 100
+  fireRate: 5
+  maxAmmo: 10
+  startingAmmo: 5
+  startingReserveAmmo: 90
+  hitLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  weaponPrefab: {fileID: 4857032400631167434, guid: 3f943a99d25ebf944a4e38bdf35ebd36, type: 3}
+  verticalRecoil: 2
+  horizontalRecoil: 0.5
+  shakeAmount: 0.015
+  shakeDuration: 0.08
+  droppedWeaponPrefab: {fileID: 8504112465175379713, guid: baf2fef12841125498b017d4de5c0968, type: 3}
+  currentAmmo: 0
+  ammoInitialized: 0

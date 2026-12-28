@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2acde1aba4bf1424dbe16a00b96388d2, type: 3}
+  m_Name: WaterGun
+  m_EditorClassIdentifier: Assembly-CSharp::WeaponData
+  weaponName: WaterGun
+  damage: 10
+  range: 100
+  fireRate: 0.1
+  maxAmmo: 1000
+  startingAmmo: 1000
+  startingReserveAmmo: 90
+  hitLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  weaponPrefab: {fileID: 3102350251843330630, guid: 913586c6017596b48955b5e7d5e4d0fc, type: 3}
+  verticalRecoil: 2
+  horizontalRecoil: 0.5
+  shakeAmount: 0.015
+  shakeDuration: 0.08
+  droppedWeaponPrefab: {fileID: 3853377394771352299, guid: 919b274ee2d854846964fc61823960be, type: 3}
+  currentAmmo: 94
+  ammoInitialized: 1

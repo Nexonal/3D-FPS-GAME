@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2acde1aba4bf1424dbe16a00b96388d2, type: 3}
+  m_Name: VoltGun
+  m_EditorClassIdentifier: Assembly-CSharp::WeaponData
+  weaponName: VoltGun
+  damage: 10
+  range: 100
+  fireRate: 0.1
+  maxAmmo: 100
+  startingAmmo: 30
+  startingReserveAmmo: 90
+  hitLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  weaponPrefab: {fileID: 6894228483405208370, guid: 208c37adcf72cf542bda8ed1e704669a, type: 3}
+  verticalRecoil: 2
+  horizontalRecoil: 0.5
+  shakeAmount: 0.015
+  shakeDuration: 0.08
+  droppedWeaponPrefab: {fileID: 5327270966599751713, guid: efc24cf5eb8973d46bde3d073f35b4da, type: 3}
+  currentAmmo: 0
+  ammoInitialized: 0
